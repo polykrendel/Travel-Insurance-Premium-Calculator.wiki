@@ -1,4 +1,4 @@
-Home\
-Quick Start\
-User Guide\
+Home
+Quick Start
+User Guide
 FAQ
