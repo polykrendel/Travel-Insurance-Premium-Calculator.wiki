@@ -69,5 +69,4 @@
 * Quick Start
 * User Guide
 * FAQ
-* Troubleshooting
-* Release#  Notes
+
