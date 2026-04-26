@@ -66,7 +66,7 @@
 ### Навигация по Wiki
 Рекомендуемые следующие страницы:
 
-* Quick Start
-* User Guide
-* FAQ
+* [Quick Start](Quick-Start)
+* [User Guide](User-Guide)
+* [FAQ](FAQ)
 
